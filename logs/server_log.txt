@@ -1,0 +1,25 @@
+2025-09-11 14:43:26,898 - INFO - Server initialized on 127.0.0.1:8000
+2025-09-11 14:43:26,898 - INFO - Listening on 127.0.0.1:8000 . . . 
+2025-09-11 14:49:13,914 - INFO - Server initialized on 127.0.0.1:8000
+2025-09-11 14:49:13,915 - INFO - Listening on 127.0.0.1:8000 . . . 
+2025-09-11 14:49:42,369 - INFO - Incoming connection at ('127.0.0.1', 50844) . . .
+2025-09-11 14:50:01,736 - INFO - Incoming connection at ('127.0.0.1', 57218) . . .
+2025-09-11 14:50:09,465 - INFO - Server shutting down . . .
+2025-09-11 14:51:24,087 - INFO - Server initialized on 127.0.0.1:8000
+2025-09-11 14:51:24,088 - INFO - Listening on 127.0.0.1:8000 . . . 
+2025-09-11 14:51:25,601 - INFO - Server shutting down . . .
+2025-09-11 15:00:41,408 - INFO - Server initialized on 127.0.0.1:8000
+2025-09-11 15:00:41,408 - INFO - Listening on 127.0.0.1:8000 . . . 
+2025-09-11 15:02:11,127 - INFO - Server shutting down . . .
+2025-09-11 15:02:14,247 - INFO - Server initialized on 127.0.0.1:8000
+2025-09-11 15:02:14,248 - INFO - Listening on 127.0.0.1:8000 . . . 
+2025-09-11 15:03:26,032 - INFO - Server shutting down . . .
+2025-09-11 15:03:50,447 - INFO - Server initialized on 127.0.0.1:8000
+2025-09-11 15:03:50,448 - INFO - Listening on 127.0.0.1:8000 . . . 
+2025-09-11 15:04:25,049 - INFO - Server shutting down . . .
+2025-09-11 15:08:18,127 - INFO - Server initialized on 127.0.0.1:8000
+2025-09-11 15:08:18,128 - INFO - Listening on 127.0.0.1:8000 . . . 
+2025-09-11 15:32:51,397 - INFO - Server shutting down . . .
+2025-09-15 13:31:35,989 - INFO - Server initialized on 127.0.0.1:8000
+2025-09-15 13:31:35,990 - INFO - Listening on 127.0.0.1:8000 . . . 
+2025-09-15 13:35:28,053 - INFO - Server shutting down . . .
